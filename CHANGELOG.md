@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Docs, examples and the issue template use the ClickStack name instead of HyperDX, and the
+  ClickStack issue link points at `ClickHouse/ClickStack`.
+
 ### Added
 
 - `CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md` and issue templates.

@@ -5,8 +5,8 @@ contact_links:
     about: >-
       Missing resources or attributes, and most unexpected apply behaviour, originate
       upstream. This provider is generated from it.
-  - name: ClickStack / HyperDX
-    url: https://github.com/hyperdxio/hyperdx/issues
+  - name: ClickStack
+    url: https://github.com/ClickHouse/ClickStack/issues
     about: Questions about ClickStack itself, its API or its UI behaviour.
   - name: Crossplane community Slack
     url: https://slack.crossplane.io/

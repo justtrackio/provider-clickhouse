@@ -27,7 +27,7 @@ const unusedObjectID = "000000000000000000000000"
 //
 // That is where the ClickStack API surface turns a harmless no-op into a
 // deadlock. The upstream client builds "<collection>/<id>", which for an empty
-// id collapses to the collection path with a trailing slash, and HyperDX
+// id collapses to the collection path with a trailing slash, and ClickStack
 // serves that as the collection itself - HTTP 200 with a JSON array - instead
 // of 404. Decoding an array into the single-object response envelope then
 // fails:
@@ -132,7 +132,7 @@ var ExternalNameConfigs = map[string]config.ExternalName{
 	"clickhouse_udf_attachment": config.TemplatedStringAsIdentifier("", "{{ .parameters.function_name }}/{{ .parameters.service_id }}"),
 
 	// ------------------------------------------------------------------
-	// ClickStack (HyperDX)
+	// ClickStack
 	// ------------------------------------------------------------------
 	//
 	// Every ClickStack resource exposes a read-only `id` (a Mongo ObjectID
