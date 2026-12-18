@@ -1,6 +1,6 @@
 # provider-clickhouse
 
-**Manage ClickHouse Cloud _and_ your ClickStack (HyperDX) observability stack as Kubernetes resources.**
+**Manage ClickHouse Cloud _and_ your ClickStack observability stack as Kubernetes resources.**
 
 [![Release](https://img.shields.io/github/v/release/justtrackio/provider-clickhouse?sort=semver&logo=github)](https://github.com/justtrackio/provider-clickhouse/releases/latest)
 [![CI](https://github.com/justtrackio/provider-clickhouse/actions/workflows/ci.yml/badge.svg)](https://github.com/justtrackio/provider-clickhouse/actions/workflows/ci.yml)
@@ -15,13 +15,13 @@ generated with [Upjet](https://github.com/crossplane/upjet) from the official
 
 ## Why this provider
 
-It covers **all 25 upstream resources — including the 9 ClickStack (HyperDX) ones**, which
+It covers **all 25 upstream resources — including the 9 ClickStack ones**, which
 means your observability configuration becomes GitOps-managed alongside everything else:
 
 > Saved searches, dashboards, alerts, sources, webhooks, teams and roles as YAML,
 > reconciled continuously, reviewed in pull requests, and deleted when the branch is.
 
-If you have ever rebuilt a HyperDX saved search by hand after someone deleted it, or
+If you have ever rebuilt a ClickStack saved search by hand after someone deleted it, or
 struggled to keep the same set of dashboards across staging and production, this is
 the gap it closes. ClickStack support requires a specific execution mode — see
 [why](#why-terraform-cli-mode) for the (fairly interesting) packaging reason.
